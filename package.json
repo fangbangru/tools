@@ -1,0 +1,34 @@
+{
+  "name": "toolhub-showcase",
+  "version": "1.0.0",
+  "description": "A comprehensive collection of online tools for developers and designers. Fast, secure, and completely free to use.",
+  "keywords": [
+    "developer-tools",
+    "online-tools",
+    "json-formatter",
+    "base64-encoder",
+    "url-encoder",
+    "hash-generator",
+    "password-generator",
+    "qr-generator",
+    "web-tools",
+    "utility-tools",
+    "productivity",
+    "developer-productivity"
+  ],
+  "homepage": "https://toolspark.tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/toolhub-showcase.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/toolhub-showcase/issues"
+  },
+  "author": {
+    "name": "ToolHub Team",
+    "email": "hello@toolspark.tools",
+    "url": "https://toolspark.tools"
+  },
+  "license": "MIT",
+  "private": false
+}
